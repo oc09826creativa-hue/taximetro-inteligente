@@ -1,0 +1,7 @@
+{
+  "name": "Taxímetro Inteligente",
+  "description": "Una aplicación de taxímetro profesional que permite configurar tarifas personalizadas (diurna/nocturna), rastrear distancia vía GPS, calcular el tiempo transcurrido y obtener desgloses inteligentes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
